@@ -1,0 +1,5 @@
+sn\lindor\model\Ventes.class
+sn\lindor\model\Type.class
+sn\lindor\Main.class
+sn\lindor\util\HibernateUtil.class
+sn\lindor\model\Tissus.class
